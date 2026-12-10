@@ -11,10 +11,6 @@
 
 [**HTML 웹 뷰어 다운로드 페이지**](https://github.com/AppleMalcom/cas500-urban-change-detection/blob/main/dundchon-change-viewer.html)
 
-1. 위 링크에서 **Download raw file** 버튼을 선택합니다.
-2. 다운로드한 HTML 파일을 웹 브라우저에서 엽니다.
-3. 비교할 두 촬영일을 선택하고 변화 후보를 확인합니다.
-
 웹 뷰어는 사전에 산출한 연구 결과를 포함하는 단일 HTML 파일이다. 실행에 Python, GPU, 모델 가중치 및 원본 ARD가 필요하지 않으며, 실시간 추론을 수행하지 않는다.
 
 ## 1. 사용한 데이터
@@ -124,10 +120,10 @@ T1–T3 비교에서 동측 구역의 일부 변화 후보는 원본 영상에�
 
 ## 5. 코드 실행 안내
 
-연구 결과만 확인하는 경우 상단의 HTML 웹 뷰어를 다운로드합니다. 분석을 직접 실행하는 경우 다음 절차를 따릅니다.
+연구 결과만 확인하는 경우 상단의 HTML 웹 뷰어를 다운로드한다. 분석을 직접 실행하는 경우 다음 절차를 따른다.
 
-1. [국토정보맵](https://map.ngii.go.kr/)에서 도엽번호 `37705096`의 세 시점 L3A ARD를 다운로드하고 압축을 풉니다.
-2. 원본 TIFF와 보조 XML이 포함된 시점별 폴더를 Google Drive에 배치합니다. 데이터 폴더 구조는 다음과 같습니다.
+1. [국토정보맵](https://map.ngii.go.kr/)에서 도엽번호 `37705096`의 세 시점 L3A ARD를 다운로드하고 압축을 푼다.
+2. 원본 TIFF와 보조 XML이 포함된 시점별 폴더를 Google Drive에 배치한다. 데이터 폴더 구조는 다음과 같다.
 
 ```text
 cas500-urban-change-data/
@@ -136,9 +132,9 @@ cas500-urban-change-data/
 └── L3A_202602100109_20251222_37705096/
 ```
 
-3. [위성영상판독.ipynb](notebooks/위성영상판독.ipynb)를 Google Colab에서 열고 GPU 런타임을 선택합니다.
-4. 첫 셀에서 Google Drive를 연결하고, 두 번째 셀의 `data_dir`에 데이터 폴더 경로를 지정합니다.
-5. 셀을 위에서부터 순서대로 실행합니다.
+3. [위성영상판독.ipynb](notebooks/위성영상판독.ipynb)를 Google Colab에서 열고 GPU 런타임을 선택한다.
+4. 첫 셀에서 Google Drive를 연결하고, 두 번째 셀의 `data_dir`에 데이터 폴더 경로를 지정한다.
+5. 셀을 위에서부터 순서대로 실행한다.
 
 노트북은 ChangeFormer 공식 코드와 DSIFN-CD 사전학습 가중치를 가져오고, 전처리 및 추론 결과를 지정된 데이터 폴더에 저장한다.
 
