@@ -11,9 +11,9 @@
 
 [**HTML 웹 뷰어 다운로드 페이지**](https://github.com/AppleMalcom/cas500-urban-change-detection/blob/main/dundchon-change-viewer.html)
 
-1. 위 링크에서 GitHub의 **Download raw file**(원본 파일 다운로드) 버튼을 선택해 주세요.
-2. 다운로드한 `dundchon-change-viewer.html`을 Chrome 또는 Edge 등의 웹 브라우저에서 열어 주세요.
-3. 비교할 두 촬영일을 선택하고 원본 RGB 영상과 변화 후보, 분석 제외 영역을 확인해 주세요.
+1. 위 링크에서 GitHub의 **Download raw file**(원본 파일 다운로드) 버튼을 선택합니다.
+2. 다운로드한 `dundchon-change-viewer.html`을 Chrome 또는 Edge 등의 웹 브라우저에서 엽니다.
+3. 비교할 두 촬영일을 선택하고 원본 RGB 영상과 변화 후보, 분석 제외 영역을 확인합니다.
 
 웹 뷰어는 사전에 산출한 연구 결과를 포함하는 단일 HTML 파일입니다. 뷰어 실행에는 Python, GPU, 모델 가중치 또는 원본 ARD 파일이 필요하지 않습니다. 별도의 실시간 변화 탐지를 수행하는 서비스는 아닙니다.
 
@@ -88,10 +88,10 @@ HTML 웹 뷰어에서는 두 촬영일을 선택해 사전에 산출한 결과�
 
 ## 5. 연구 코드 실행 안내
 
-웹 뷰어만 확인하려면 상단 다운로드 안내를 이용해 주세요. 아래 절차는 연구 분석을 직접 재실행하려는 경우에만 필요합니다.
+웹 뷰어만 확인하려면 상단 다운로드 안내를 이용하시면 됩니다. 아래 절차는 연구 분석을 직접 재실행하려는 경우에만 필요합니다.
 
-1. [국토정보맵](https://map.ngii.go.kr/)에서 도엽번호 `37705096`의 세 촬영일에 해당하는 L3A ARD를 직접 내려받고 압축을 풀어 주세요. 각 시점의 폴더에는 원본 TIFF와 보조 XML이 있어야 합니다.
-2. 세 시점의 폴더를 Google Drive의 한 폴더에 배치해 주세요. 노트북에서 사용하는 폴더명은 아래와 같습니다.
+1. [국토정보맵](https://map.ngii.go.kr/)에서 도엽번호 `37705096`의 세 촬영일에 해당하는 L3A ARD를 직접 내려받고 압축을 풉니다. 각 시점의 폴더에는 원본 TIFF와 보조 XML이 있어야 합니다.
+2. 세 시점의 폴더를 Google Drive의 한 폴더에 배치합니다. 노트북에서 사용하는 폴더명은 아래와 같습니다.
 
 ```text
 cas500-urban-change-data/
@@ -100,9 +100,9 @@ cas500-urban-change-data/
 └── L3A_202602100109_20251222_37705096/
 ```
 
-3. [위성영상판독.ipynb](notebooks/위성영상판독.ipynb)를 Google Colab에서 열고 GPU 런타임을 선택해 주세요.
-4. 첫 셀에서 Google Drive를 연결하고, 두 번째 셀의 `data_dir`을 자료를 저장한 폴더로 지정해 주세요. 이후 셀을 위에서부터 순서대로 실행해 주세요.
-5. 노트북은 공식 저장소에서 ChangeFormer 코드와 DSIFN-CD 사전학습 가중치를 가져오고, 전처리 자료 및 변화 후보 GeoTIFF를 지정한 데이터 폴더에 저장합니다. 모델과 가중치의 이용 조건은 [ChangeFormer 공식 저장소](https://github.com/wgcban/ChangeFormer)에서 확인해 주세요.
+3. [위성영상판독.ipynb](notebooks/위성영상판독.ipynb)를 Google Colab에서 열고 GPU 런타임을 선택합니다.
+4. 첫 셀에서 Google Drive를 연결하고, 두 번째 셀의 `data_dir`을 자료를 저장한 폴더로 지정합니다. 이후 셀을 위에서부터 순서대로 실행합니다.
+5. 노트북은 공식 저장소에서 ChangeFormer 코드와 DSIFN-CD 사전학습 가중치를 가져오고, 전처리 자료 및 변화 후보 GeoTIFF를 지정한 데이터 폴더에 저장합니다. 모델과 가중치의 이용 조건은 [ChangeFormer 공식 저장소](https://github.com/wgcban/ChangeFormer)에서 확인할 수 있습니다.
 
 ## 참고문헌
 
